@@ -1,20 +1,22 @@
 import { NgModule } from '@angular/core';
-import { BrowserModule, provideClientHydration } from '@angular/platform-browser';
+import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule } from '@angular/forms';
 
-import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { RegistroCursosComponent } from './components/registro-cursos/registro-cursos.component';
+import { ListaCursosComponent } from './components/lista-cursos/lista-cursos.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    RegistroCursosComponent,
+    ListaCursosComponent
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    FormsModule
   ],
-  providers: [
-    provideClientHydration()
-  ],
+  providers: [],
   bootstrap: [AppComponent]
 })
 export class AppModule { }

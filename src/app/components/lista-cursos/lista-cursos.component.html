@@ -1,0 +1,49 @@
+<div class="seccion-cursos">
+  <h2>Cursos registrados</h2>
+
+  <div *ngIf="cursos.length === 0" class="mensaje-vacio">
+    No hay cursos registrados.
+  </div>
+
+  <div *ngIf="cursos.length > 0" class="lista-cursos">
+    <div *ngFor="let curso of cursos" class="tarjeta-curso">
+      
+      <div class="encabezado-curso">
+        <h3>{{ curso.nombre }}</h3>
+        <span class="etiqueta-nivel" [ngClass]="obtenerClaseNivel(curso.nivel)">
+          {{ curso.nivel }}
+        </span>
+      </div>
+
+      <div class="info-curso">
+        <p>
+          <strong>Duracion:</strong> {{ curso.duracion }} horas
+        </p>
+        <p>
+          <strong>Estado:</strong>
+          <span class="etiqueta-estado" [ngClass]="obtenerClaseEstado(curso.estado)">
+            {{ curso.estado }}
+          </span>
+        </p>
+      </div>
+
+      <div class="acciones-curso">
+        <button 
+          class="boton boton-estado"
+          [ngClass]="curso.estado === 'Activo' ? 'boton-desactivar' : 'boton-activar'"
+          (click)="cambiarEstado(curso.id)"
+        >
+          {{ obtenerTextoBoton(curso) }}
+        </button>
+
+        <button 
+          class="boton boton-eliminar"
+          (click)="eliminar(curso.id)"
+        >
+          Eliminar
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>

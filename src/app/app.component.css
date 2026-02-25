@@ -1,0 +1,324 @@
+/* ============================================
+   ESTILOS GLOBALES
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  height: 100%;
+}
+
+.contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ============================================
+   ENCABEZADO
+   ============================================ */
+
+.encabezado {
+  background: linear-gradient(135deg, #1e5ba8 0%, #2a7ec4 100%);
+  color: white;
+  padding: 40px 20px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(30, 91, 168, 0.15);
+}
+
+.encabezado h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.encabezado p {
+  font-size: 14px;
+  opacity: 0.95;
+  font-weight: 300;
+}
+
+/* ============================================
+   CONTENIDO PRINCIPAL
+   ============================================ */
+
+.contenido-principal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.seccion {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+}
+
+.seccion h2 {
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* ============================================
+   FORMULARIO
+   ============================================ */
+
+.seccion-registro {
+  display: flex;
+  flex-direction: column;
+}
+
+.seccion-registro form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.campo-formulario {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo-formulario input,
+.campo-formulario select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  background: white;
+}
+
+.campo-formulario input::placeholder {
+  color: #999;
+}
+
+.campo-formulario input:focus,
+.campo-formulario select:focus {
+  outline: none;
+  border-color: #1e5ba8;
+  box-shadow: 0 0 0 3px rgba(30, 91, 168, 0.1);
+}
+
+.boton-agregar {
+  background: #1e5ba8;
+  color: white;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.boton-agregar:hover {
+  background: #154382;
+}
+
+/* ============================================
+   LISTA DE CURSOS
+   ============================================ */
+
+.seccion-cursos {
+  display: flex;
+  flex-direction: column;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+  font-size: 14px;
+}
+
+.lista-cursos {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tarjeta-curso {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 20px;
+  background: white;
+  transition: all 0.3s;
+}
+
+.tarjeta-curso:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #1e5ba8;
+}
+
+.encabezado-curso {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.encabezado-curso h3 {
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+  flex: 1;
+  font-weight: 600;
+}
+
+/* ============================================
+   ETIQUETAS
+   ============================================ */
+
+.etiqueta-nivel {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #f0f0f0;
+  color: #333;
+}
+
+.nivel-básico {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.nivel-intermedio {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.nivel-avanzado {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.info-curso {
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.info-curso p {
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.etiqueta-estado {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.estado-activo {
+  background: #d4edda;
+  color: #155724;
+}
+
+.estado-inactivo {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* ============================================
+   BOTONES
+   ============================================ */
+
+.acciones-curso {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.boton {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.boton-estado {
+  background: #ffc107;
+  color: white;
+}
+
+.boton-estado:hover {
+  background: #e0a800;
+}
+
+.boton-activar {
+  background: #ffc107;
+  color: white;
+}
+
+.boton-activar:hover {
+  background: #e0a800;
+}
+
+.boton-desactivar {
+  background: #ffc107;
+  color: white;
+}
+
+.boton-desactivar:hover {
+  background: #e0a800;
+}
+
+.boton-eliminar {
+  background: #dc3545;
+  color: white;
+}
+
+.boton-eliminar:hover {
+  background: #c82333;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .contenido-principal {
+    grid-template-columns: 1fr;
+  }
+
+  .seccion {
+    padding: 25px;
+  }
+
+  .encabezado h1 {
+    font-size: 24px;
+  }
+
+  .acciones-curso {
+    flex-direction: column;
+  }
+
+  .boton {
+    width: 100%;
+  }
+}

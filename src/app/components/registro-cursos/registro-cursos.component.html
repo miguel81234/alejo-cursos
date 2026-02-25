@@ -1,0 +1,37 @@
+<div class="seccion-registro">
+  <h2>Registrar nuevo curso</h2>
+  
+  <form (ngSubmit)="agregarCurso()">
+    <div class="campo-formulario">
+      <input 
+        type="text" 
+        placeholder="Nombre del curso"
+        [(ngModel)]="nombre"
+        name="nombre"
+        required
+      />
+    </div>
+
+    <div class="campo-formulario">
+      <input 
+        type="number" 
+        placeholder="Duración (horas)"
+        [(ngModel)]="duracion"
+        name="duracion"
+        required
+      />
+    </div>
+
+    <div class="campo-formulario">
+      <select [(ngModel)]="nivel" name="nivel">
+        <option value="Básico">Básico</option>
+        <option value="Intermedio">Intermedio</option>
+        <option value="Avanzado">Avanzado</option>
+      </select>
+    </div>
+
+    <button type="submit" class="boton-agregar">
+      Agregar curso
+    </button>
+  </form>
+</div>
